@@ -11,8 +11,13 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 # Inherit from device makefile.
 $(call inherit-product, device/xiaomi/earth/device.mk)
 
-# Inherit some common LineageOS stuff.
+# Inherit some common EvolutionX stuff.
 $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
+
+WITH_GMS := true
+TARGET_INCLUDE_ACCORD := false
+BUILD_BCR := false
+TARGET_ENABLE_BLUR := false
 
 PRODUCT_NAME := lineage_earth
 PRODUCT_DEVICE := earth
