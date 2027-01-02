@@ -79,8 +79,7 @@ BOARD_MKBOOTIMG_ARGS := \
     --tags_offset $(BOARD_KERNEL_TAGS_OFFSET) \
     --dtb_offset $(BOARD_DTB_OFFSET) \
     --pagesize $(BOARD_KERNEL_PAGESIZE) \
-    --header_version $(BOARD_BOOTIMG_HEADER_VERSION) \
-    --board ""
+    --header_version $(BOARD_BOOTIMG_HEADER_VERSION)
 
 # Display
 TARGET_SCREEN_DENSITY := 320
