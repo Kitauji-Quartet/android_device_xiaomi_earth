@@ -1,7 +1,7 @@
 echo "Cloning Stuffs Needed For Earth"
 
 # Other earth stuffs
-git clone https://github.com/Kitauji-Quartet/vendor_xiaomi_earth.git -b lineage-24.0-ims vendor/xiaomi/earth --depth=1
+git clone https://github.com/Kitauji-Quartet/vendor_xiaomi_earth.git -b tmp/17.2 vendor/xiaomi/earth --depth=1
 git clone https://github.com/Kitauji-Quartet/android_kernel_xiaomi_earth.git -b lineage-24.0 kernel/xiaomi/earth --depth=1
 git clone https://github.com/Kitauji-Quartet/minami-sign.git -b keys vendor/lineage-priv/keys
 
