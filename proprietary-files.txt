@@ -516,6 +516,7 @@ vendor/firmware/txpowerctrl.cfg
 
 # Display
 vendor/bin/hw/android.hardware.graphics.allocator@4.0-service-mediatek
+system/lib64/libunwindstack.so:vendor/lib64/libunwindstack-stock.so;FIX_SONAME
 vendor/bin/hw/vendor.mediatek.hardware.pq@2.2-service
 vendor/etc/init/android.hardware.graphics.allocator@4.0-service-mediatek.rc
 vendor/etc/init/vendor.mediatek.hardware.pq@2.2-service.rc
